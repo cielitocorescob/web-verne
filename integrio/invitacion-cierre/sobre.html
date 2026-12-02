@@ -14,7 +14,7 @@
   .pieza { position: relative; width: 1080px; height: 1919px; overflow: hidden; background: url(fotos/sobre.png) 0 0 / 1080px 1919px no-repeat; color: var(--texto); font-family: 'Poppins', sans-serif; text-align: center; }
   .card { position: absolute; left: 120px; right: 120px; top: 135px; }
   .h { font-family: 'Andes Rounded', sans-serif; font-weight: 900; line-height: 1.02; color: var(--cafe); }
-  .orn { display: flex; align-items: center; justify-content: center; gap: 16px; margin: 44px auto; width: 520px; }
+  .orn { display: flex; align-items: center; justify-content: center; gap: 16px; margin: 36px auto; width: 520px; }
   .orn i { flex: 1; height: 2px; background: var(--oro); opacity: .7; }
   .orn b { width: 12px; height: 12px; border-radius: 50%; background: var(--oro); }
   .etq { font-family: 'Andes Rounded', sans-serif; font-weight: 700; font-size: 26px; color: var(--oro); }
@@ -23,6 +23,10 @@
   .vivir { display: grid; grid-template-columns: 1fr 1fr; gap: 16px 40px; text-align: left; width: 620px; margin: 24px auto 0; }
   .vivir div { display: flex; gap: 12px; align-items: baseline; font-size: 25px; line-height: 1.35; }
   .vivir div::before { content: ''; flex: none; width: 9px; height: 9px; border-radius: 50%; background: var(--oro); transform: translateY(-3px); }
+  .fecha { display: flex; align-items: center; justify-content: center; gap: 34px; color: var(--cafe); }
+  .fecha > span { font-family: 'Andes Rounded', sans-serif; font-weight: 700; font-size: 40px; }
+  .fecha > i { width: 3px; height: 130px; background: var(--oro); border-radius: 2px; }
+  .fecha small { display: block; font-size: 22px; margin-top: 6px; color: var(--texto); }
 </style>
 </head>
 <body>
@@ -34,9 +38,10 @@
 
     <div class="orn"><i></i><b></b><i></i></div>
 
-    <div style="display:grid;grid-template-columns:1fr 1fr;gap:20px">
-      <div><div class="etq">Cuándo</div><div class="val">Domingo 20 de diciembre</div><div class="sub">desde las 3:30 p. m.</div></div>
-      <div><div class="etq">Dónde</div><div class="val">Integrio</div><div class="sub">Urb. Guardia Republicana<br>Mz F Lotes 12 y 13, Lambayeque</div></div>
+    <div class="fecha">
+      <span>Domingo</span><i></i>
+      <div><div class="h" style="font-size:120px;line-height:.9">20</div><small>de diciembre</small></div>
+      <i></i><span>3:30 p. m.</span>
     </div>
 
     <div class="orn"><i></i><b></b><i></i></div>
@@ -52,9 +57,14 @@
     </div>
 
     <div class="orn" style="margin-bottom:30px"><i></i><b></b><i></i></div>
-    <p style="font-size:25px;line-height:1.45">Confirma tu asistencia hasta el<br><b style="font-weight:500;color:var(--cafe)">miércoles 16 de diciembre</b> al <b style="font-weight:500;color:var(--cafe)">910 639 776</b></p>
+    <div class="h" style="font-size:44px">Confirma tu asistencia</div>
+    <p style="font-size:30px;margin-top:10px;color:var(--cafe);font-weight:500">WhatsApp 910 639 776</p>
+    <div class="h" style="font-size:60px;color:var(--oro);font-weight:700;margin-top:34px">¡Los esperamos!</div>
   </div>
-  <div class="h" style="position:absolute;left:0;right:0;top:1250px;font-size:40px;color:var(--oro);font-weight:700">¡Los esperamos!</div>
+  <div style="position:absolute;left:0;right:0;top:1262px;display:flex;flex-direction:column;align-items:center;gap:6px;font-size:20px;line-height:1.35;text-align:center">
+    <svg width="26" height="26" viewBox="0 0 24 24" fill="#b08a3e"><path d="M12 22s-7-7.3-7-12.5a7 7 0 0 1 14 0C19 14.7 12 22 12 22zm0-9.5a3 3 0 1 0 0-6 3 3 0 0 0 0 6z"/></svg>
+    <span>Integrio, Urb. Guardia Republicana<br>Mz F Lotes 12 y 13, Lambayeque</span>
+  </div>
 </section>
 </body>
 </html>
