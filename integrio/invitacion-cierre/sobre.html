@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Integrio — Invitación cierre de año (sobre)</title>
+<style>
+  @font-face { font-family: 'Andes Rounded'; font-weight: 900; src: url(../fonts-marca/AndesRounded-Black.otf) format('opentype'); }
+  @font-face { font-family: 'Andes Rounded'; font-weight: 700; src: url(../fonts-marca/AndesRounded-Bold.otf) format('opentype'); }
+  @font-face { font-family: 'Poppins'; font-weight: 400; src: url(fonts/Poppins-400.woff2) format('woff2'); }
+  @font-face { font-family: 'Poppins'; font-weight: 500; src: url(fonts/Poppins-500.woff2) format('woff2'); }
+  :root { --cafe:#6b3f2a; --terracota:#a8613f; --oro:#b08a3e; --texto:#5a4a40; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { background: #e9e4de; display: flex; justify-content: center; padding: 40px 0; }
+  .pieza { position: relative; width: 1080px; height: 1919px; overflow: hidden; background: url(fotos/sobre.png) 0 0 / 1080px 1919px no-repeat; color: var(--texto); font-family: 'Poppins', sans-serif; text-align: center; }
+  .card { position: absolute; left: 120px; right: 120px; top: 135px; }
+  .h { font-family: 'Andes Rounded', sans-serif; font-weight: 900; line-height: 1.02; color: var(--cafe); }
+  .orn { display: flex; align-items: center; justify-content: center; gap: 16px; margin: 44px auto; width: 520px; }
+  .orn i { flex: 1; height: 2px; background: var(--oro); opacity: .7; }
+  .orn b { width: 12px; height: 12px; border-radius: 50%; background: var(--oro); }
+  .etq { font-family: 'Andes Rounded', sans-serif; font-weight: 700; font-size: 26px; color: var(--oro); }
+  .val { font-size: 30px; color: var(--cafe); font-weight: 500; margin-top: 4px; }
+  .sub { font-size: 22px; margin-top: 2px; }
+  .vivir { display: grid; grid-template-columns: 1fr 1fr; gap: 16px 40px; text-align: left; width: 620px; margin: 24px auto 0; }
+  .vivir div { display: flex; gap: 12px; align-items: baseline; font-size: 25px; line-height: 1.35; }
+  .vivir div::before { content: ''; flex: none; width: 9px; height: 9px; border-radius: 50%; background: var(--oro); transform: translateY(-3px); }
+</style>
+</head>
+<body>
+<section class="pieza" id="invitacion-sobre">
+  <div class="card">
+    <p style="font-family:'Andes Rounded';font-weight:700;font-size:34px;color:var(--oro)">Te invitamos a celebrar</p>
+    <div class="h" style="font-size:90px;margin-top:24px">Pequeños pasos,<br>grandes historias</div>
+    <p style="font-size:27px;margin-top:22px">Nuestro cierre de año, un año creciendo juntos.</p>
+
+    <div class="orn"><i></i><b></b><i></i></div>
+
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:20px">
+      <div><div class="etq">Cuándo</div><div class="val">Domingo 20 de diciembre</div><div class="sub">desde las 3:30 p. m.</div></div>
+      <div><div class="etq">Dónde</div><div class="val">Integrio</div><div class="sub">Urb. Guardia Republicana<br>Mz F Lotes 12 y 13, Lambayeque</div></div>
+    </div>
+
+    <div class="orn"><i></i><b></b><i></i></div>
+
+    <div class="etq">Lo que viviremos juntos</div>
+    <div class="vivir">
+      <div>Entrega de diplomas</div>
+      <div>Show de Bule Bule</div>
+      <div>Espacio decorado</div>
+      <div>Fotos Polaroid</div>
+      <div>Torta y compartir</div>
+      <div>Muestra del año</div>
+    </div>
+
+    <div class="orn" style="margin-bottom:30px"><i></i><b></b><i></i></div>
+    <p style="font-size:25px;line-height:1.45">Confirma tu asistencia hasta el<br><b style="font-weight:500;color:var(--cafe)">miércoles 16 de diciembre</b> al <b style="font-weight:500;color:var(--cafe)">910 639 776</b></p>
+  </div>
+  <div class="h" style="position:absolute;left:0;right:0;top:1250px;font-size:40px;color:var(--oro);font-weight:700">¡Los esperamos!</div>
+</section>
+</body>
+</html>
