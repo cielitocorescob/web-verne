@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Integrio — Te estamos buscando</title>
+<style>
+  @font-face { font-family: 'Andes Rounded'; font-weight: 900; src: url(../fonts-marca/AndesRounded-Black.otf) format('opentype'); }
+  @font-face { font-family: 'Poppins'; font-weight: 400; src: url(fonts/Poppins-400.woff2) format('woff2'); }
+  @font-face { font-family: 'Poppins'; font-weight: 500; src: url(fonts/Poppins-500.woff2) format('woff2'); }
+  :root { --terracota:#c07a5a; --amarillo:#f5bb4d; --teal:#538797; --verde:#bfd0b0; --verde-osc:#94a883; --crema:#fffcf8; --crema-am:#fde6bf; --gris:#5b5957; --gris-osc:#3f3b38; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { background: #e9e4de; display: flex; justify-content: center; padding: 40px 0; }
+  .pieza { position: relative; width: 1080px; height: 1920px; overflow: hidden; background: var(--crema); color: var(--gris); font-family: 'Poppins', sans-serif; }
+  .abs { position: absolute; }
+  .h { font-family: 'Andes Rounded', sans-serif; font-weight: 900; line-height: 1; color: var(--terracota); }
+  .req { display: flex; gap: 20px; align-items: center; }
+  .req .ic { flex: none; width: 62px; height: 62px; border-radius: 50%; display: flex; align-items: center; justify-content: center; }
+  .req p { font-size: 27px; line-height: 1.3; }
+  .req b { font-weight: 500; color: var(--gris-osc); }
+</style>
+</head>
+<body>
+<section class="pieza" id="busqueda-maestra-historia">
+  <svg width="0" height="0" style="position:absolute"><defs>
+    <symbol id="iso" viewBox="0 0 100 150">
+      <circle cx="50" cy="21" r="20" fill="#f5bb4d"/><rect x="6" y="50" width="88" height="27" rx="3" fill="#bfd0b0"/>
+      <path d="M9 84h82a3 3 0 0 1 3 3v61H74a24 24 0 0 0-48 0H6V87a3 3 0 0 1 3-3z" fill="#538797"/>
+    </symbol></defs></svg>
+  <!-- Foto -->
+  <div class="abs" style="left:0;right:0;top:540px;height:640px;overflow:hidden">
+    <div class="abs" style="left:230px;top:70px;width:620px;height:900px;border-radius:310px 310px 0 0;background:#e9efe4"></div>
+    <img class="abs" src="fotos/maestra-logo.png" style="left:-90px;top:10px;width:1260px">
+  </div>
+
+  <!-- Logo -->
+  <div class="abs" style="right:64px;top:160px;display:flex;flex-direction:column;align-items:center">
+    <svg width="54" height="81" viewBox="0 0 100 150"><use href="#iso"/></svg>
+    <div class="h" style="font-size:44px;margin-top:6px">integrio</div>
+    <div style="font-size:14px;font-weight:500;color:var(--terracota);margin-top:2px">creciendo juntos</div>
+  </div>
+
+  <div class="abs" style="left:76px;top:170px;width:640px">
+    <span style="display:inline-block;background:var(--teal);color:#fff;font-weight:500;font-size:28px;padding:10px 30px 9px;border-radius:40px">Maestra Integrio</span>
+    <div class="h" style="font-size:110px;margin-top:26px">Te estamos<br><span style="color:var(--gris-osc)">buscando</span></div>
+    <p style="font-size:36px;margin-top:18px">¡Únete a nuestro equipo!</p>
+  </div>
+
+  <div class="abs" style="left:76px;right:76px;top:1204px">
+    <div class="h" style="font-size:38px;color:var(--teal)">Requisitos</div>
+    <div style="display:flex;flex-direction:column;gap:16px;margin-top:18px">
+      <div class="req"><div class="ic" style="background:var(--terracota)"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 9l10-5 10 5-10 5z"/><path d="M6 11v5c3 2 9 2 12 0v-5M22 9v6"/></svg></div><p>Título en Educación.</p></div>
+      <div class="req"><div class="ic" style="background:var(--amarillo)"><svg width="30" height="30" viewBox="0 0 24 24" fill="#fff"><path d="M12 22s-7-7.3-7-12.5a7 7 0 0 1 14 0C19 14.7 12 22 12 22zm0-9.5a3 3 0 1 0 0-6 3 3 0 0 0 0 6z"/></svg></div><p>De preferencia de <b>Lambayeque</b>.</p></div>
+      <div class="req"><div class="ic" style="background:var(--teal)"><svg width="30" height="30" viewBox="0 0 24 24" fill="#fff"><circle cx="12" cy="7" r="3.2"/><circle cx="5" cy="9" r="2.4"/><circle cx="19" cy="9" r="2.4"/><path d="M6.5 20a5.5 5.5 0 0 1 11 0z"/><path d="M0.8 19a4.2 4.2 0 0 1 6.4-3.6A7 7 0 0 0 5.4 19z"/><path d="M23.2 19a4.2 4.2 0 0 0-6.4-3.6 7 7 0 0 1 1.8 3.6z"/></svg></div><p>Experiencia mínima de <b>1 año</b> trabajando con niños.</p></div>
+      <div class="req"><div class="ic" style="background:var(--verde-osc)"><svg width="30" height="30" viewBox="0 0 24 24" fill="#fff"><path d="M12 21s-8-5.2-8-11a4.6 4.6 0 0 1 8-3 4.6 4.6 0 0 1 8 3c0 5.8-8 11-8 11z"/></svg></div><p>Vocación, empatía y buen manejo socioemocional.</p></div>
+      <div class="req"><div class="ic" style="background:var(--terracota)"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h9l4 4v14H6z"/><path d="M15 3v4h4M9 12h7M9 16h5"/></svg></div><p>Adjuntar última boleta y referencia laboral.</p></div>
+    </div>
+  </div>
+
+  <!-- Contacto -->
+  <div class="abs" style="left:76px;right:76px;top:1672px;display:flex;flex-direction:row;justify-content:space-between;align-items:center">
+    <div style="display:inline-flex;align-items:center;gap:16px;background:var(--terracota);color:#fff;border-radius:60px;padding:14px 30px 14px 20px;width:max-content">
+      <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 20.5l1.3-4.2A8.5 8.5 0 1 1 8 19.4z"/><path d="M9 8.5c0 3.5 3 6.5 6.5 6.5l1.3-1.6-2.3-1.2-1 .9a4.6 4.6 0 0 1-2.6-2.6l.9-1-1.2-2.3z" fill="#fff" stroke="none"/></svg>
+      <span class="h" style="color:#fff;font-size:46px">910 639 776</span>
+    </div>
+    <div style="display:inline-flex;align-items:center;gap:14px;border:2px solid var(--verde-osc);border-radius:60px;padding:12px 30px 12px 20px;width:max-content;background:var(--crema)">
+      <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#94a883" stroke-width="2" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>
+      <span style="font-weight:500;font-size:28px;color:var(--gris-osc)">integriocentro@gmail.com</span>
+    </div>
+  </div>
+
+  <!-- Dirección -->
+  <div class="abs" style="left:76px;right:76px;top:1772px;display:flex;align-items:center;justify-content:center;gap:12px;font-size:23px;line-height:1.35">
+    <svg width="26" height="26" viewBox="0 0 24 24" fill="#f5bb4d"><path d="M12 22s-7-7.3-7-12.5a7 7 0 0 1 14 0C19 14.7 12 22 12 22zm0-9.5a3 3 0 1 0 0-6 3 3 0 0 0 0 6z"/></svg>
+    <span>Urb. Guardia Republicana Mz F Lotes 12 y 13, Lambayeque</span>
+  </div>
+</section>
+</body>
+</html>
