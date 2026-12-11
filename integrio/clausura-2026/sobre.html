@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Integrio — Clausura 2026 (sobre)</title>
+<style>
+  @font-face { font-family: 'Andes Rounded'; font-weight: 900; src: url(../fonts-marca/AndesRounded-Black.otf) format('opentype'); }
+  @font-face { font-family: 'Andes Rounded'; font-weight: 700; src: url(../fonts-marca/AndesRounded-Bold.otf) format('opentype'); }
+  @font-face { font-family: 'Poppins'; font-weight: 400; src: url(fonts/Poppins-400.woff2) format('woff2'); }
+  @font-face { font-family: 'Poppins'; font-weight: 500; src: url(fonts/Poppins-500.woff2) format('woff2'); }
+  :root { --cafe:#6b3f2a; --terracota:#a8613f; --oro:#b08a3e; --texto:#5a4a40; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { background: #e9e4de; display: flex; justify-content: center; padding: 40px 0; }
+  .pieza { position: relative; width: 1080px; height: 1919px; overflow: hidden; background: url(fotos/sobre.png) 0 0 / 1080px 1919px no-repeat; color: var(--texto); font-family: 'Poppins', sans-serif; text-align: center; }
+  .card { position: absolute; left: 120px; right: 120px; top: 135px; }
+  .h { font-family: 'Andes Rounded', sans-serif; font-weight: 900; line-height: 1.02; color: var(--cafe); }
+  .orn { display: flex; align-items: center; justify-content: center; gap: 16px; margin: 36px auto; width: 520px; }
+  .orn i { flex: 1; height: 2px; background: var(--oro); opacity: .7; }
+  .orn b { width: 12px; height: 12px; border-radius: 50%; background: var(--oro); }
+  .etq { font-family: 'Andes Rounded', sans-serif; font-weight: 700; font-size: 26px; color: var(--oro); }
+  .val { font-size: 30px; color: var(--cafe); font-weight: 500; margin-top: 4px; }
+  .sub { font-size: 22px; margin-top: 2px; }
+  .vivir { display: grid; grid-template-columns: 1fr 1fr; gap: 16px 40px; text-align: left; width: 640px; margin: 22px auto 0; }
+  .vivir div { display: flex; gap: 12px; align-items: baseline; font-size: 25px; line-height: 1.35; }
+  .vivir div::before { content: ''; flex: none; width: 9px; height: 9px; border-radius: 50%; background: var(--oro); transform: translateY(-3px); }
+  .fecha { display: flex; align-items: center; justify-content: center; gap: 34px; color: var(--cafe); }
+  .fecha > span { font-family: 'Andes Rounded', sans-serif; font-weight: 700; font-size: 40px; }
+  .fecha > i { width: 3px; height: 130px; background: var(--oro); border-radius: 2px; }
+  .fecha small { display: block; font-size: 22px; margin-top: 6px; color: var(--texto); }
+</style>
+</head>
+<body>
+<section class="pieza" id="clausura-sobre">
+  <div class="card">
+    <p style="font-family:'Andes Rounded';font-weight:700;font-size:34px;color:var(--oro)">Te invitamos a nuestra</p>
+    <div class="h" style="font-size:96px;margin-top:24px">Clausura 2026</div>
+    <p style="font-size:27px;margin-top:22px">Cerramos juntos un año de juego,<br>descubrimientos y grandes historias.</p>
+
+    <div class="orn"><i></i><b></b><i></i></div>
+
+    <div class="fecha">
+      <span>Domingo</span><i></i>
+      <div><div class="h" style="font-size:120px;line-height:.9">27</div><small>de diciembre</small></div>
+      <i></i><span>9:30 a. m.</span>
+    </div>
+    <p style="font-size:21px;margin-top:20px;font-style:italic">Fecha tentativa, sujeta a la confirmación de las familias.</p>
+
+    <div class="orn"><i></i><b></b><i></i></div>
+
+    <div class="etq">Lo que viviremos juntos</div>
+    <div class="vivir">
+      <div>Clausura del año</div>
+      <div>Entrega de diplomas</div>
+      <div>Compartir con los niños</div>
+      <div>Informe del IV bimestre</div>
+    </div>
+
+    <div class="orn" style="margin-bottom:30px"><i></i><b></b><i></i></div>
+    <div class="h" style="font-size:44px">Confirma tu asistencia</div>
+    <p style="font-size:30px;margin-top:10px;color:var(--cafe);font-weight:500">WhatsApp 910 639 776</p>
+    <p style="font-size:20px;margin-top:22px;display:flex;align-items:center;justify-content:center;gap:8px;white-space:nowrap"><svg width="22" height="22" viewBox="0 0 24 24" fill="#b08a3e"><path d="M12 22s-7-7.3-7-12.5a7 7 0 0 1 14 0C19 14.7 12 22 12 22zm0-9.5a3 3 0 1 0 0-6 3 3 0 0 0 0 6z"/></svg>Integrio, Urb. Guardia Republicana Mz F Lotes 12 y 13, Lambayeque</p>
+    <div class="h" style="font-size:60px;color:var(--oro);font-weight:700;margin-top:22px">¡Los esperamos!</div>
+  </div>
+  </section>
+</body>
+</html>
