@@ -1,0 +1,223 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Integrio, brochure verano 2027</title>
+<style>
+  @font-face { font-family: 'Andes Rounded'; font-weight: 900; src: url(../fonts-marca/AndesRounded-Black.otf) format('opentype'); }
+  @font-face { font-family: 'Andes Rounded'; font-weight: 700; src: url(../fonts-marca/AndesRounded-Bold.otf) format('opentype'); }
+  @font-face { font-family: 'Poppins'; font-weight: 400; src: url(fonts/Poppins-400.woff2) format('woff2'); }
+  @font-face { font-family: 'Poppins'; font-weight: 500; src: url(fonts/Poppins-500.woff2) format('woff2'); }
+  @font-face { font-family: 'Poppins'; font-weight: 600; src: url(fonts/Poppins-600.woff2) format('woff2'); }
+  @page { size: 210mm 297mm; margin: 0; }
+  :root { --terracota:#c07a5a; --amarillo:#f5bb4d; --teal:#538797; --verde:#bfd0b0; --verde-osc:#94a883; --crema:#fffcf8; --crema-am:#fde6bf; --rosa:#f8ece4; --gris:#5b5957; --gris-osc:#3f3b38; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  body { background: #e9e4de; }
+  .pagina { position: relative; width: 794px; height: 1123px; overflow: hidden; background: var(--crema); color: var(--gris); font-family: 'Poppins', sans-serif; margin: 0 auto 30px; page-break-after: always; }
+  @media print { body { background: none; } .pagina { margin: 0; } }
+  .h { font-family: 'Andes Rounded', sans-serif; font-weight: 900; line-height: 1.05; color: var(--terracota); }
+  .ph { background-size: cover; background-position: center; }
+  p { font-size: 15.5px; line-height: 1.6; }
+  b { font-weight: 600; color: var(--gris-osc); }
+  .iso { position: absolute; right: 44px; top: 40px; }
+  .tabs { position: absolute; left: 0; right: 0; display: flex; }
+  .tabs span { flex: 1; text-align: center; font-weight: 500; font-size: 13px; padding: 8px 0 6px; border-radius: 18px 18px 0 0; margin: 0 3px; color: #fff; }
+  .grupo-panel { position: absolute; left: 0; right: 0; bottom: 0; height: 460px; padding: 40px 48px; color: #fff; }
+  .grupo-panel .h { color: #fff; }
+  .meta { display: flex; align-items: center; gap: 10px; font-size: 15px; }
+  .areas { display: grid; grid-template-columns: 1fr 1fr; gap: 18px 36px; margin-top: 26px; border-top: 2px dashed rgba(255,255,255,.45); padding-top: 24px; }
+  .areas div { font-size: 14.5px; line-height: 1.5; padding-left: 16px; position: relative; }
+  .areas div::before { content: ''; position: absolute; left: 0; top: 8px; width: 7px; height: 7px; border-radius: 50%; background: #fff; }
+  .areas b { color: #fff; }
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute"><defs>
+  <symbol id="iso" viewBox="0 0 100 150"><circle cx="50" cy="21" r="20" fill="#f5bb4d"/><rect x="6" y="50" width="88" height="27" rx="3" fill="#bfd0b0"/><path d="M9 84h82a3 3 0 0 1 3 3v61H74a24 24 0 0 0-48 0H6V87a3 3 0 0 1 3-3z" fill="#538797"/></symbol>
+  <symbol id="iso-b" viewBox="0 0 100 150"><g fill="#fff"><circle cx="50" cy="21" r="20"/><rect x="6" y="50" width="88" height="27" rx="3"/><path d="M9 84h82a3 3 0 0 1 3 3v61H74a24 24 0 0 0-48 0H6V87a3 3 0 0 1 3-3z"/></g></symbol>
+  <symbol id="sol" viewBox="0 0 600 300"><g transform="translate(300 300)">
+    <path d="M0 0L-300 -40L-300 -150Z" fill="#94a883"/><path d="M0 0L-290 -175L-215 -260Z" fill="#c07a5a"/><path d="M0 0L-180 -285L-60 -300Z" fill="#bfd0b0"/>
+    <path d="M0 0L-15 -300L95 -295Z" fill="#c07a5a"/><path d="M0 0L135 -270L225 -205Z" fill="#94a883"/><path d="M0 0L255 -165L300 -60Z" fill="#c07a5a"/><circle r="120" fill="#f5bb4d"/></g></symbol>
+  <symbol id="i-gente" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="8" cy="7" r="3"/><circle cx="17" cy="9" r="2.3"/><path d="M2.5 20c0-3.3 2.5-6 5.5-6s5.5 2.7 5.5 6M14 20c0-2.6 1.4-4.6 3.2-4.6S20.5 17.4 20.5 20"/></g></symbol>
+  <symbol id="i-cal" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="5" width="17" height="15" rx="2.5"/><path d="M3.5 10h17M8 3v4M16 3v4"/></g></symbol>
+  <symbol id="i-reloj" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></g></symbol>
+  <symbol id="i-sem" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19V9M9 19V5M14 19v-7M19 19V8"/></g></symbol>
+  <symbol id="i-wsp" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.2 2.2 2.2 0 0 0 .1-1.3c0-.1-.2-.2-.5-.3z"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path fill="currentColor" d="M12 22s-7-7.3-7-12.5a7 7 0 0 1 14 0C19 14.7 12 22 12 22zm0-9.5a3 3 0 1 0 0-6 3 3 0 0 0 0 6z"/></symbol>
+</defs></svg>
+
+<!-- 1 PORTADA -->
+<section class="pagina" id="p1">
+  <div style="display:flex;height:34px"><i style="flex:1;background:var(--teal)"></i><i style="flex:1;background:var(--verde)"></i><i style="flex:1;background:var(--terracota)"></i><i style="flex:1;background:var(--amarillo)"></i></div>
+  <svg style="position:absolute;left:97px;top:640px" width="600" height="300"><use href="#sol"/></svg>
+  <div style="position:absolute;left:0;right:0;top:150px;text-align:center">
+    <svg width="96" height="144" viewBox="0 0 100 150"><use href="#iso"/></svg>
+    <div class="h" style="font-size:72px;margin-top:10px">integrio</div>
+    <div style="font-weight:500;font-size:15px;color:var(--terracota);margin-top:6px">Creciendo juntos</div>
+  </div>
+  <div class="ph" style="position:absolute;left:247px;top:560px;width:300px;height:380px;border-radius:999px 999px 24px 24px;border:9px solid #fff;background-image:url(../talleres-verano/fotos/nina-arena.jpg);background-position:50% 25%"></div>
+  <div style="position:absolute;left:0;right:0;top:940px;bottom:0;background:var(--terracota)"></div>
+  <div style="position:absolute;left:0;right:0;top:985px;text-align:center;color:#fff">
+    <div class="h" style="color:#fff;font-size:46px">Verano 2027</div>
+    <p style="font-size:17px;margin-top:8px">Talleres del 4 al 29 de enero</p>
+  </div>
+</section>
+
+<!-- 2 INTRO -->
+<section class="pagina" id="p2" style="background:var(--terracota)">
+  <svg style="position:absolute;left:0;top:0" width="794" height="1123"><g opacity=".9">
+    <circle cx="260" cy="40" r="90" fill="#e0b0a0"/><path d="M640 30l120 40-20 70-120-40z" fill="#538797"/><path d="M700 60l80 -20 10 50z" fill="#f5bb4d"/>
+    <rect x="-20" y="250" width="70" height="120" rx="6" fill="#bfd0b0"/><circle cx="20" cy="640" r="60" fill="#e0b0a0"/><rect x="740" y="560" width="70" height="90" rx="6" fill="#e0b0a0"/>
+    <path d="M60 980l110 30-40 100z" fill="#538797"/><rect x="560" y="1000" width="140" height="90" rx="6" fill="#e0b0a0" transform="rotate(-8 630 1045)"/><path d="M720 900l60 100-80 10z" fill="#bfd0b0"/>
+    <rect x="300" y="1060" width="90" height="60" rx="6" fill="#f5bb4d"/>
+  </g></svg>
+  <div style="position:absolute;left:84px;right:84px;top:90px;bottom:130px;background:var(--crema);border-radius:20px;padding:20px">
+    <div style="border:1.5px solid #e6c9b8;border-radius:14px;height:100%;padding:44px 40px">
+      <div class="h" style="font-size:50px">Crecemos<br>libres, curiosos<br>y seguros</div>
+      <p style="margin-top:26px;font-size:16.5px;color:var(--gris-osc)">Una experiencia de verano que acompaña el desarrollo de cada niño.</p>
+      <p style="margin-top:22px">Diseñamos talleres que acompañan el desarrollo integral de los niños <span style="color:var(--terracota)">a través del juego, la emoción y el descubrimiento.</span></p>
+      <p style="margin-top:18px">Nuestros espacios invitan a explorar, moverse y crear con materiales reales, arte, agua, arena y naturaleza, siempre con un acompañamiento respetuoso y profesional.</p>
+      <p style="margin-top:18px">Trabajamos desde una metodología socioconstructivista, inspirada en Reggio Emilia, que reconoce al niño como protagonista de su aprendizaje y respeta sus tiempos y procesos.</p>
+      <div class="ph" style="height:180px;border-radius:16px;margin-top:24px;background-image:url(../talleres-verano/fotos/grupo-hojas.jpg);background-position:50% 45%"></div>
+      <p style="margin-top:22px;font-style:italic;font-weight:600;color:var(--gris-osc)">Aquí, cada etapa se vive a su propio ritmo.</p>
+    </div>
+  </div>
+</section>
+
+<!-- 3 INFORMACION GENERAL -->
+<section class="pagina" id="p3">
+  <svg class="iso" width="24" height="36" viewBox="0 0 100 150" style="z-index:3"><use href="#iso-b"/></svg>
+  <div class="ph" style="position:absolute;left:0;right:0;top:350px;bottom:0;background-image:url(../talleres-verano/fotos/nina-arena.jpg);background-position:50% 35%;z-index:-0"></div>
+  <div style="position:absolute;left:0;right:0;top:0;height:380px;background:var(--verde);border-radius:0 0 34px 34px;z-index:1"></div>
+  <div class="h" style="position:absolute;left:56px;top:56px;color:#fff;font-size:38px;z-index:2">Información general</div>
+  <div style="position:absolute;left:56px;right:56px;top:136px;display:grid;grid-template-columns:1fr 1fr;gap:28px 40px;color:#fff;z-index:2">
+    <div class="meta" style="align-items:flex-start"><svg width="30" height="30" style="flex:none"><use href="#i-gente"/></svg><div><b style="color:#fff">Dirigido a:</b><br>Familias con niños de<br>18 meses a 5 años</div></div>
+    <div class="meta" style="align-items:flex-start"><svg width="30" height="30" style="flex:none"><use href="#i-cal"/></svg><div><b style="color:#fff">Frecuencia:</b><br>Lunes, miércoles y viernes</div></div>
+    <div class="meta" style="align-items:flex-start"><svg width="30" height="30" style="flex:none"><use href="#i-reloj"/></svg><div><b style="color:#fff">Horario:</b><br>9:00 a. m. a 12:00 p. m.</div></div>
+    <div class="meta" style="align-items:flex-start"><svg width="30" height="30" style="flex:none"><use href="#i-sem"/></svg><div><b style="color:#fff">Duración:</b><br>4 semanas, del 4 al 29 de enero</div></div>
+  </div>
+  <div style="position:absolute;right:60px;top:318px;width:132px;height:132px;border-radius:50%;background:var(--terracota);border:6px solid #fff;color:#fff;text-align:center;z-index:3;display:flex;flex-direction:column;justify-content:center">
+    <span style="font-size:12px;font-weight:500">Inicio</span><span class="h" style="color:#fff;font-size:46px;line-height:.95">04</span><span style="font-size:14px">de enero</span>
+  </div>
+</section>
+
+<!-- 4 BENEFICIOS Y QUE HAREMOS -->
+<section class="pagina" id="p4">
+  <div style="position:absolute;left:0;right:0;top:0;height:330px;background:var(--amarillo);border-radius:0 0 34px 34px"></div>
+  <svg class="iso" width="24" height="36" viewBox="0 0 100 150"><use href="#iso-b"/></svg>
+  <div class="h" style="position:absolute;left:56px;top:56px;color:#fff;font-size:38px">Beneficios</div>
+  <div style="position:absolute;left:56px;right:56px;top:130px;display:grid;grid-template-columns:1fr 1fr;gap:18px 34px;color:#fff">
+    <p style="font-size:15px">• Acompañamiento cercano y respetuoso</p>
+    <p style="font-size:15px">• Experiencias que fortalecen la autonomía y la creatividad</p>
+    <p style="font-size:15px">• Entorno seguro y acogedor, con patio de grass natural</p>
+    <p style="font-size:15px">• Familias acompañadas, con orientación y contención</p>
+    <p style="font-size:15px">• Grupos organizados por etapa de desarrollo</p>
+    <p style="font-size:15px">• Materiales incluidos</p>
+  </div>
+  <div class="h" style="position:absolute;left:56px;top:390px;font-size:36px">¿Qué haremos este verano?</div>
+  <div style="position:absolute;left:56px;right:56px;top:460px;display:grid;grid-template-columns:repeat(4,1fr);gap:18px;text-align:center">
+    <div><div class="ph" style="height:300px;border-radius:999px 999px 18px 18px;background-image:url(../talleres-verano/fotos/arte-hojas.jpg);background-position:50% 35%"></div><p style="margin-top:10px;font-family:'Andes Rounded';font-weight:700;font-size:18px;color:var(--gris-osc)">Arte</p></div>
+    <div><div class="ph" style="height:300px;border-radius:999px 999px 18px 18px;background-image:url(../talleres-verano/fotos/agua.jpg);background-position:50% 55%"></div><p style="margin-top:10px;font-family:'Andes Rounded';font-weight:700;font-size:18px;color:var(--gris-osc)">Agua y arena</p></div>
+    <div><div class="ph" style="height:300px;border-radius:999px 999px 18px 18px;background-image:url(../talleres-verano/fotos/movimiento.jpg);background-position:60% 60%"></div><p style="margin-top:10px;font-family:'Andes Rounded';font-weight:700;font-size:18px;color:var(--gris-osc)">Movimiento</p></div>
+    <div><div class="ph" style="height:300px;border-radius:999px 999px 18px 18px;background-image:url(../talleres-verano/fotos/naturaleza.jpg);background-position:45% 50%"></div><p style="margin-top:10px;font-family:'Andes Rounded';font-weight:700;font-size:18px;color:var(--gris-osc)">Naturaleza</p></div>
+  </div>
+  <div style="position:absolute;left:56px;right:56px;top:860px;border:1.5px solid #ead6c9;border-radius:18px;padding:30px 40px;text-align:center">
+    <p><span style="color:var(--terracota)">Talleres en grupos organizados por etapa de desarrollo,</span> para que cada niño se mueva, se exprese y descubra con seguridad.</p>
+    <p style="margin-top:14px"><span style="color:var(--terracota)">Lo esencial del verano:</span> jugar, crear, moverse y aprender en un entorno seguro.</p>
+  </div>
+  <svg style="position:absolute;left:0;right:0;bottom:0" width="794" height="120"><g opacity=".9">
+    <rect x="80" y="70" width="60" height="60" rx="6" fill="#bfd0b0" transform="rotate(12 110 100)"/><circle cx="400" cy="120" r="44" fill="#fde6bf"/><path d="M640 120l70-80 40 80z" fill="#f8ece4"/>
+  </g></svg>
+</section>
+
+<!-- 5 GRUPO 1 -->
+<section class="pagina" id="p5">
+  <div class="ph" style="position:absolute;left:0;right:0;top:0;height:700px;background-image:url(../talleres-verano/fotos/bebe-arroz.jpg);background-position:50% 40%"></div>
+  <div class="tabs" style="top:625px"><span style="background:var(--terracota)">Grupo 1</span><span style="background:var(--teal)">Grupo 2</span></div>
+  <div class="grupo-panel" style="background:var(--terracota);height:430px">
+    <div style="display:flex;justify-content:space-between;align-items:flex-start">
+      <div><div class="h" style="font-size:42px">Exploradores</div><p style="font-style:italic;font-weight:600;font-size:16px;margin-top:4px">Mis primeros descubrimientos</p></div>
+      <div class="meta" style="align-items:flex-start"><svg width="22" height="22" style="flex:none"><use href="#i-cal"/></svg><div><b style="color:#fff">Frecuencia:</b><br>Lunes, miércoles y viernes</div></div>
+    </div>
+    <div style="display:flex;justify-content:space-between;margin-top:18px">
+      <div class="meta"><svg width="22" height="22"><use href="#i-gente"/></svg><span><b style="color:#fff">Edad:</b> 18 meses a 2 años, con acompañamiento</span></div>
+      <div class="meta"><svg width="22" height="22"><use href="#i-reloj"/></svg><span><b style="color:#fff">Horario:</b> 9:00 a. m. a 12:00 p. m.</span></div>
+    </div>
+    <div class="areas">
+      <div><b>Movimiento:</b> mi cuerpo explora, gatea, trepa y gana confianza, con música y juegos corporales.</div>
+      <div><b>Arte:</b> arcilla, papel y primeros encuentros con la pintura y la gráfica.</div>
+      <div><b>Agua y arena:</b> llenar, vaciar y sentir texturas como agua, arena y arroz.</div>
+      <div><b>Naturaleza:</b> hojas, tierra y experiencias sensoriales en el patio.</div>
+    </div>
+    <p style="font-size:13.5px;margin-top:22px;opacity:.95">Los niños participan junto a mamá, papá o un adulto cercano, que los acompaña en cada experiencia.</p>
+  </div>
+</section>
+
+<!-- 6 GRUPO 2 -->
+<section class="pagina" id="p6">
+  <div class="ph" style="position:absolute;left:0;right:0;top:0;height:700px;background-image:url(../talleres-verano/fotos/arte-hojas.jpg);background-position:50% 30%"></div>
+  <svg class="iso" width="24" height="36" viewBox="0 0 100 150" style="z-index:2"><use href="#iso-b"/></svg>
+  <div class="tabs" style="top:625px"><span style="background:var(--teal)">Grupo 2</span><span style="background:var(--terracota)">Grupo 1</span></div>
+  <div class="grupo-panel" style="background:var(--teal);height:430px">
+    <div style="display:flex;justify-content:space-between;align-items:flex-start">
+      <div><div class="h" style="font-size:42px">Creadores</div><p style="font-style:italic;font-weight:600;font-size:16px;margin-top:4px">Imaginación que toma forma</p></div>
+      <div class="meta" style="align-items:flex-start"><svg width="22" height="22" style="flex:none"><use href="#i-cal"/></svg><div><b style="color:#fff">Frecuencia:</b><br>Lunes, miércoles y viernes</div></div>
+    </div>
+    <div style="display:flex;justify-content:space-between;margin-top:18px">
+      <div class="meta"><svg width="22" height="22"><use href="#i-gente"/></svg><span><b style="color:#fff">Edad:</b> 3 a 5 años</span></div>
+      <div class="meta"><svg width="22" height="22"><use href="#i-reloj"/></svg><span><b style="color:#fff">Horario:</b> 9:00 a. m. a 12:00 p. m.</span></div>
+    </div>
+    <div class="areas">
+      <div><b>Movimiento:</b> circuitos, obstáculos y equilibrio, con ritmos y baile con telas.</div>
+      <div><b>Arte:</b> construcciones, arcilla y collage con elementos naturales para expresar lo que sienten.</div>
+      <div><b>Agua y arena:</b> trasvases, construcciones en el arenero y pequeños experimentos.</div>
+      <div><b>Naturaleza:</b> observar, recolectar y hacer preguntas sobre lo que encuentran en el patio.</div>
+    </div>
+    <p style="font-size:13.5px;margin-top:22px;opacity:.95">Exploran con autonomía junto a nuestras maestras, en grupos reducidos.</p>
+  </div>
+</section>
+
+<!-- 7 INVERSION + GALERIA -->
+<section class="pagina" id="p7">
+  <svg class="iso" width="24" height="36" viewBox="0 0 100 150"><use href="#iso"/></svg>
+  <div class="h" style="position:absolute;left:56px;top:70px;font-size:38px">Inversión</div>
+  <div style="position:absolute;left:56px;right:56px;top:140px;border:1.5px solid #ead6c9;border-radius:18px;padding:10px 30px 16px">
+    <table style="width:100%;border-collapse:collapse;font-size:15px;color:var(--gris-osc)">
+      <tr style="color:var(--terracota);font-size:13.5px"><td style="padding:14px 0;border-bottom:1.5px solid var(--terracota)">Edades</td><td style="border-bottom:1.5px solid var(--terracota)">Frecuencia</td><td style="border-bottom:1.5px solid var(--terracota);text-align:right">Costo</td></tr>
+      <tr><td style="padding:20px 0;border-bottom:1.5px dashed #ead6c9">18 meses a 2 años<br><span style="font-size:12.5px;color:var(--gris)">Con acompañamiento</span></td><td style="border-bottom:1.5px dashed #ead6c9">Lunes, miércoles y viernes</td><td style="border-bottom:1.5px dashed #ead6c9;text-align:right"><span class="h" style="font-size:26px">S/ 300</span><br><span style="font-size:12px;color:var(--gris)">(S/ 25 por taller)</span></td></tr>
+      <tr><td style="padding:20px 0">3 a 5 años</td><td>Lunes, miércoles y viernes</td><td style="text-align:right"><span class="h" style="font-size:26px">S/ 300</span><br><span style="font-size:12px;color:var(--gris)">(S/ 25 por taller)</span></td></tr>
+    </table>
+  </div>
+  <p style="position:absolute;left:56px;top:470px;font-size:14px">El pago incluye los materiales. Son 12 talleres, del 4 al 29 de enero.</p>
+  <div class="h" style="position:absolute;left:56px;top:540px;font-size:30px;color:var(--gris-osc)">Así se vive el verano en Integrio</div>
+  <div style="position:absolute;left:56px;right:56px;top:600px;bottom:60px;display:grid;grid-template-columns:1.25fr 1fr 1fr;grid-template-rows:1fr 1fr;gap:12px">
+    <div class="ph" style="grid-row:span 2;border-radius:16px;background-image:url(../talleres-verano/fotos/espuma.jpg);background-position:50% 40%"></div>
+    <div class="ph" style="border-radius:16px;background-image:url(../talleres-verano/fotos/arena.jpg)"></div>
+    <div class="ph" style="border-radius:16px;background-image:url(../talleres-verano/fotos/pintura.jpg);background-position:50% 30%"></div>
+    <div class="ph" style="border-radius:16px;background-image:url(../talleres-verano/fotos/aros.jpg);background-position:50% 50%"></div>
+    <div class="ph" style="border-radius:16px;background-image:url(../talleres-verano/fotos/pizarra.jpg);background-position:40% 60%"></div>
+  </div>
+</section>
+
+<!-- 8 CIERRE -->
+<section class="pagina" id="p8">
+  <div class="ph" style="position:absolute;left:0;right:0;top:0;height:520px;background-image:url(../talleres-verano/fotos/sonrisa.jpg);background-position:40% 35%;border-radius:0 0 34px 34px"></div>
+  <div style="position:absolute;left:56px;right:56px;top:580px;display:flex;justify-content:space-between;align-items:flex-start;gap:40px">
+    <div style="text-align:center;flex:none;width:230px">
+      <svg width="70" height="105" viewBox="0 0 100 150"><use href="#iso"/></svg>
+      <div class="h" style="font-size:46px;margin-top:6px">integrio</div>
+      <div style="font-weight:500;font-size:12px;color:var(--terracota);margin-top:4px">Creciendo juntos</div>
+    </div>
+    <div style="text-align:right">
+      <div class="h" style="font-size:38px">Los primeros<br>días importan</div>
+      <p style="margin-top:14px">Por eso cuidamos una adaptación progresiva para que tu peque se sienta seguro, acompañado y en confianza.</p>
+    </div>
+  </div>
+  <div style="position:absolute;left:56px;right:56px;bottom:70px;background:var(--terracota);color:#fff;border-radius:22px;padding:30px 36px;display:flex;justify-content:space-between;align-items:center">
+    <div><div class="h" style="color:#fff;font-size:28px">Separa su cupo</div><p style="font-size:14px;margin-top:6px;display:flex;align-items:center;gap:6px"><svg width="16" height="16"><use href="#i-pin"/></svg>Urb. Guardia Republicana Mz F Lotes 12 y 13, Lambayeque</p></div>
+    <div class="h" style="background:#fff;color:var(--gris-osc);border-radius:40px;padding:12px 24px;font-size:28px;display:flex;align-items:center;gap:10px;white-space:nowrap"><svg width="28" height="28" style="color:#3c9a5f"><use href="#i-wsp"/></svg>910 639 776</div>
+  </div>
+</section>
+</body>
+</html>
