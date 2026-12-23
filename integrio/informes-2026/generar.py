@@ -176,6 +176,7 @@ if __name__ == '__main__':
     n, fx = ninos[nid], fotos[nid]
     os.makedirs(f'{D}/html', exist_ok=True)
     for fm in fmts:
-        body = formato_a(n, fx) if fm == 'A' else formato_b(n, fx)
+        from formato_c import formato_c
+        body = {'A': formato_a, 'B': formato_b, 'C': formato_c}[fm](n, fx)
         open(f'{D}/html/{nid}-{fm}.html', 'w').write(HEAD.format(t=f'Integrio, informe {n["nombre"]} {fm}') + body + '</body></html>')
         print('ok', nid, fm)

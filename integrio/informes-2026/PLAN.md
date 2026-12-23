@@ -6,6 +6,7 @@ Informe personalizado por niño, estilo Reggio Emilia, A4 vertical para imprimir
 - `generar.py` arma dos formatos de 4 páginas a partir de `datos/ninos.json` (textos) y `datos/fotos.json` (fotos y descripciones por niño).
   - **Formato A, documentación:** portada con foto en arco, carta a la familia y recorrido, "Sus cien lenguajes" (4 experiencias con lo que fortalecen), logros, sugerencia para casa, mensaje y espacio para que la familia escriba.
   - **Formato B, historia de aprendizaje:** portada terracota con foto circular, "Así vivió este año", "Historias para contar" (una historia principal y tres secundarias), logros numerados, "En casa pueden…", mensaje y espacio para la familia.
+  - **Formato C, periódico:** una hoja A4 por los dos lados, para entregar enrollada y atada con cuerda. Portada con nombre a modo de cabecera de diario, mosaico de fotos, titular y recorrido en dos columnas; atrás, "Sus cien lenguajes", logros, "En casa", carta al niño y espacio para la familia. Incluye una hoja de etiquetas (4 por A4) para atar el rollo. Código en `formato_c.py`.
 - `render.js` genera los PNG por página y el PDF A4: `node render.js renzo-A renzo-B`.
 - Ejemplo hecho: Renzo, en los dos formatos.
 - `datos/` y `fotos/` no se suben al repositorio (datos y fotos de menores).
