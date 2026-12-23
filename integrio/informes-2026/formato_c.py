@@ -1,6 +1,8 @@
 """Formato C: periódico de una hoja (frente y reverso) para entregar enrollado, más etiqueta."""
 from html import escape as e
 
+MASTHEAD = 'Noticias de un gran año'
+
 def foto(n, f):
     return f'../fotos/{n["id"]}/{f}'
 
@@ -9,30 +11,32 @@ def formato_c(n, fx):
     rule = 'height:1.5px;background:var(--gris-osc)'
     cab = (f'<div style="position:absolute;left:56px;right:56px;top:46px"><div style="{rule}"></div>'
            '<div style="display:flex;justify-content:space-between;font-size:11.5px;color:var(--gris);padding:7px 0 5px">'
-           '<span>Informativo | Vivencias</span><span>Integrio, Lambayeque</span><span>Diciembre 2026</span></div>'
+           '<span>Informativo | Vivencias</span><span>Integrio, Lambayeque</span><span>Diciembre de 2026</span></div>'
            f'<div style="{rule};height:.8px"></div></div>')
     def pie(k):
         return ('<div style="position:absolute;left:56px;right:56px;bottom:30px;display:flex;justify-content:space-between;'
                 'font-size:10.5px;color:#a89c93;border-top:.8px solid #d9cfc6;padding-top:6px">'
                 f'<span>Integrio, creciendo juntos</span><span>Página {k}</span></div>')
     out = []
-    mosaico = ('<div style="display:grid;grid-template-columns:1.3fr 1fr;grid-template-rows:1fr 1fr;gap:8px;height:480px">'
+    mosaico = ('<div style="display:grid;grid-template-columns:1.3fr 1fr;grid-template-rows:1fr 1fr;gap:8px;height:470px">'
                f'<div class="ph" style="grid-row:span 2;background-image:url({foto(n, fx["portada"])});background-position:50% 35%"></div>'
                f'<div class="ph" style="background-image:url({foto(n, F[0]["f"])});background-position:{F[0]["pos"]}"></div>'
                f'<div class="ph" style="background-image:url({foto(n, F[3]["f"])});background-position:{F[3]["pos"]}"></div></div>')
     out.append(
         f'<section class="pg" id="c1" style="background:#fffdf9">{cab}'
-        '<div style="position:absolute;left:56px;right:56px;top:96px;text-align:center">'
-        f'<div class="h" style="font-size:118px;line-height:1;color:var(--gris-osc)">{nom}</div>'
-        '<div style="display:flex;justify-content:space-between;align-items:center;font-size:12px;color:var(--gris);margin-top:8px;'
+        '<div style="position:absolute;left:56px;right:56px;top:92px;text-align:center">'
+        '<div class="hb" style="font-size:14px;color:var(--terracota)">Edición especial de fin de año</div>'
+        f'<div class="h" style="font-size:60px;line-height:1;color:var(--gris-osc);margin-top:2px;white-space:nowrap">{MASTHEAD}</div>'
+        '<div style="display:flex;justify-content:space-between;align-items:center;font-size:12px;color:var(--gris);margin-top:10px;'
         'border-top:.8px solid var(--gris-osc);border-bottom:.8px solid var(--gris-osc);padding:6px 0">'
-        f'<span>{e(n["aula"])}</span><span class="hb" style="color:var(--terracota);font-size:13px">Recorrido de aprendizaje 2026</span>'
-        '<span>IV bimestre</span></div></div>'
-        f'<div style="position:absolute;left:56px;right:56px;top:290px">{mosaico}</div>'
-        '<div style="position:absolute;left:56px;right:56px;top:790px">'
-        f'<div class="h" style="font-size:27px;line-height:1.15">{e(n.get("titular", "Un año para descubrir, crecer y compartir"))}</div>'
-        '<div style="columns:2;column-gap:28px;column-rule:.8px solid #d9cfc6;margin-top:14px;text-align:justify;hyphens:auto">'
-        '<p style="font-size:13.2px;line-height:1.6">'
+        f'<span>{e(n["aula"])}</span><span>Cierre del año 2026</span><span>Precio: un abrazo</span></div></div>'
+        '<div style="position:absolute;left:56px;right:56px;top:236px">'
+        f'<div class="h" style="font-size:36px;line-height:1.1">{e(n.get("titular", n["nombre"] + " cierra un año lleno de descubrimientos"))}</div>'
+        f'<p style="font-size:13.5px;margin-top:8px;color:var(--gris);font-style:italic">{e(n.get("bajada", "Así vivió su año en Integrio: lo que exploró, lo que aprendió y lo que celebramos."))}</p></div>'
+        f'<div style="position:absolute;left:56px;right:56px;top:356px">{mosaico}</div>'
+        '<div style="position:absolute;left:56px;right:56px;top:846px">'
+        '<div style="columns:2;column-gap:28px;column-rule:.8px solid #d9cfc6;text-align:justify;hyphens:auto">'
+        '<p style="font-size:13.6px;line-height:1.65">'
         f'<span class="h" style="float:left;font-size:44px;line-height:.9;margin:4px 6px 0 0;color:var(--terracota)">{nom[0]}</span>'
         f'{e(n["recorrido"][1:])}</p></div></div>{pie(1)}</section>')
     exp = ''
@@ -63,9 +67,9 @@ def formato_c(n, fx):
            f'<div class="ph" style="width:130px;background-image:url({foto(n, fx["portada"])});background-position:50% 30%"></div>'
            '<div style="flex:1;padding:16px 16px 12px;position:relative">'
            '<div style="position:absolute;right:12px;top:12px;width:12px;height:12px;border-radius:50%;border:1.5px solid #cbbdb2"></div>'
-           '<p style="font-size:10.5px;color:var(--terracota);font-weight:600;margin-right:22px">Recorrido de aprendizaje 2026</p>'
+           '<p style="font-size:10.5px;color:var(--terracota);font-weight:600;margin-right:22px">Noticias de un gran año</p>'
            f'<div class="h" style="font-size:30px;margin-top:4px">{nom}</div>'
-           '<p style="font-size:10.5px;line-height:1.4;margin-top:6px">Un año de descubrimientos para leer en familia.</p>'
+           '<p style="font-size:10.5px;line-height:1.4;margin-top:6px">Edición especial de fin de año 2026, para leer en familia.</p>'
            '<div class="hb" style="position:absolute;left:16px;bottom:12px;display:flex;align-items:center;gap:6px;font-size:11px">'
            '<svg width="12" height="18" viewBox="0 0 100 150"><use href="#iso"/></svg>integrio</div></div></div>')
     out.append('<section class="pg" id="c3" style="background:#fff">'
