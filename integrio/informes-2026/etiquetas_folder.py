@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
-"""Etiquetas para la portada del folder del informe final (10 x 6,8 cm, 8 por hoja A4).
+"""Logo: se usa la imagen original del manual (logo/), en color sobre fondo claro y en blanco sobre fondo de color.
+Etiquetas para la portada del folder del informe final (10 x 6,8 cm, 8 por hoja A4).
 Dos estilos: 1 (logo arriba, fondo claro) y 2 (panel terracota con bloques)."""
 import os
 D = os.path.dirname(os.path.abspath(__file__))
@@ -11,21 +12,19 @@ def tam(n, base):
     return f'{base}pt' if len(n) <= 7 else (f'{base-6}pt' if len(n) <= 8 else f'{base-11}pt')
 
 def estilo1(n):
-    iso = ISO.format(st='width:8mm;height:12mm', a='#f5bb4d', b='#bfd0b0', c='#538797')
     return f'''<div class="et e1">
 <svg class="deco" viewBox="0 0 120 80" preserveAspectRatio="xMidYMid slice">
  <rect x="-6" y="62" width="22" height="22" rx="2" fill="#bfd0b0" transform="rotate(-12 5 73)"/><circle cx="114" cy="8" r="9" fill="#fde6bf"/>
  <path d="M104 80a12 12 0 0 1 24 0z" fill="#538797" opacity=".85"/><path d="M6 6l9 3-6 6z" fill="#c07a5a"/><circle cx="20" cy="74" r="2.4" fill="#f5bb4d"/></svg>
-<div class="logo">{iso}<div><div class="marca">integrio</div><div class="lema">creciendo juntos</div></div></div>
+<img class="logo" src="logo/logo-color.png" alt="Integrio">
 <div class="nom" style="font-size:{tam(n,40)}">{n}</div>
 <div class="tit">Recorrido de aprendizaje 2026</div></div>'''
 
 def estilo2(n):
-    iso = ISO.format(st='width:12mm;height:18mm', a='#f5bb4d', b='#bfd0b0', c='#fffcf8')
     return f'''<div class="et e2">
 <div class="panel">
  <svg class="deco" viewBox="0 0 40 80" preserveAspectRatio="xMidYMid slice"><rect x="24" y="-4" width="14" height="14" rx="1.5" fill="#f5bb4d" transform="rotate(14 31 3)"/><circle cx="6" cy="74" r="7" fill="#538797"/><path d="M30 66l8 3-6 6z" fill="#bfd0b0"/></svg>
- {iso}<div class="marca2">integrio</div></div>
+ <img class="logo2" src="logo/logo-blanco.png" alt="Integrio"></div>
 <div class="der"><div class="tit2">Recorrido de aprendizaje 2026</div>
  <div class="nom" style="font-size:{tam(n,34)}">{n}</div>
  <div class="tabs"><i style="background:#c07a5a"></i><i style="background:#f5bb4d"></i><i style="background:#bfd0b0"></i><i style="background:#538797"></i></div></div></div>'''
@@ -42,14 +41,14 @@ html{-webkit-print-color-adjust:exact;print-color-adjust:exact}body{font-family:
 .et{position:relative;width:100mm;height:68mm;overflow:hidden;outline:.25mm dashed #aaa;outline-offset:0}
 .deco{position:absolute;inset:0;width:100%;height:100%}
 .e1{background:#fffcf8;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center}
-.e1 .logo{position:relative;display:flex;align-items:center;gap:2.5mm;text-align:left}
+.e1 .logo{position:relative;height:20mm}
 .marca{font-family:'Andes Rounded';font-weight:700;font-size:15pt;line-height:1;color:#c07a5a}
 .lema{font-size:7pt;font-weight:500;color:#c07a5a;margin-top:.5mm}
-.e1 .nom{position:relative;font-family:'Andes Rounded';font-weight:900;color:#3f3b38;line-height:1;margin-top:5mm}
+.e1 .nom{position:relative;font-family:'Andes Rounded';font-weight:900;color:#3f3b38;line-height:1;margin-top:4mm}
 .e1 .tit{position:relative;font-size:9pt;margin-top:3.5mm;padding-top:2.5mm;border-top:.4mm solid #c07a5a}
 .e2{display:flex;background:#fff}
 .e2 .panel{position:relative;width:33mm;background:#c07a5a;display:flex;flex-direction:column;align-items:center;justify-content:center}
-.e2 .panel svg:not(.deco){position:relative}
+.e2 .panel .logo2{position:relative;width:21mm}
 .marca2{position:relative;font-family:'Andes Rounded';font-weight:700;font-size:11pt;color:#fff;margin-top:2.5mm}
 .der{flex:1;display:flex;flex-direction:column;justify-content:center;padding:0 6mm}
 .tit2{font-size:8.5pt;font-weight:500;color:#c07a5a}
