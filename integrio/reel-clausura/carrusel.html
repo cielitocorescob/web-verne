@@ -1,0 +1,83 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><style>
+@font-face { font-family:'Andes Rounded'; font-weight:900; src:url(../fonts-marca/AndesRounded-Black.otf) format('opentype'); }
+@font-face { font-family:'Poppins'; font-weight:500; src:url(fonts/Poppins-500.woff2) format('woff2'); }
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:#ddd;font-family:'Poppins',sans-serif}
+.slide{width:720px;height:900px;background:#fffcf8;position:relative;overflow:hidden;margin-bottom:20px}
+.fondo{position:absolute;inset:0}
+.h{position:absolute;left:0;right:0;top:62px;text-align:center;font-family:'Andes Rounded';font-weight:900;color:#c07a5a;font-size:54px;line-height:1.04}
+.s{position:absolute;left:0;right:0;text-align:center;font-size:21px;color:#3f3b38}
+.pol{position:absolute;background:#fffdf9;padding:10px 10px 42px;box-shadow:0 14px 28px rgba(40,28,20,.26),0 2px 6px rgba(40,28,20,.14)}
+.pol img{display:block;width:100%;aspect-ratio:3/4;object-fit:cover}
+.logo{position:absolute;left:50%;transform:translateX(-50%)}
+</style></head><body>
+
+<!-- Fondo con formas de marca, se repite en cada lámina -->
+<template id="formas"><svg class="fondo" width="720" height="900" viewBox="0 0 720 900">
+<circle cx="30" cy="40" r="62" fill="#f5bb4d"/><path d="M620 20l90 28-62 70z" fill="#c07a5a" opacity=".9"/>
+<circle cx="40" cy="880" r="58" fill="#538797"/><rect x="590" y="840" width="150" height="50" rx="8" fill="#bfd0b0" transform="rotate(-10 665 865)"/>
+<circle cx="680" cy="210" r="9" fill="#538797"/><circle cx="34" cy="250" r="8" fill="#c07a5a"/></svg></template>
+
+<section class="slide">
+  <div class="h" style="top:70px;font-size:60px">Así cerramos<br>nuestro año</div>
+  <p class="s" style="top:206px">Pequeños pasos, grandes historias</p>
+  <div class="pol" style="left:20px;top:420px;width:190px;transform:rotate(-9deg)"><img src="fotos/c-burbujas.jpg"></div>
+  <div class="pol" style="left:510px;top:430px;width:190px;transform:rotate(8deg)"><img src="fotos/c-paracaidas.jpg"></div>
+  <div class="pol" style="left:190px;top:270px;width:340px;transform:rotate(-2.5deg)"><img src="fotos/c-grupal.jpg"></div>
+  <img class="logo" src="logo-color.png" style="top:798px;width:78px">
+</section>
+
+<section class="slide">
+  <div class="h">Un año de historias<br>en nuestras paredes</div>
+  <div class="pol" style="left:50px;top:250px;width:330px;transform:rotate(-4deg)"><img src="fotos/c-muestra.jpg"></div>
+  <div class="pol" style="left:370px;top:330px;width:300px;transform:rotate(5deg)"><img src="fotos/c-cuadro.jpg"></div>
+  <p class="s" style="top:800px">Las familias recorrieron lo vivido en el aula.</p>
+</section>
+
+<section class="slide">
+  <div class="h">Burbujas,<br>risas y juegos</div>
+  <div class="pol" style="left:14px;top:330px;width:260px;transform:rotate(-7deg)"><img src="fotos/c-animadora.jpg"></div>
+  <div class="pol" style="left:446px;top:350px;width:260px;transform:rotate(6deg)"><img src="fotos/c-paracaidas.jpg"></div>
+  <div class="pol" style="left:200px;top:240px;width:320px;transform:rotate(-1.5deg)"><img src="fotos/c-burbujas.jpg"></div>
+  <p class="s" style="top:808px">Una mañana para jugar sin apuro.</p>
+</section>
+
+<section class="slide">
+  <div class="h">Jugamos<br>en familia</div>
+  <div class="pol" style="left:14px;top:340px;width:260px;transform:rotate(-6deg)"><img src="fotos/c-gallina.jpg"></div>
+  <div class="pol" style="left:446px;top:350px;width:260px;transform:rotate(7deg)"><img src="fotos/c-panuelos.jpg"></div>
+  <div class="pol" style="left:200px;top:240px;width:320px;transform:rotate(2deg)"><img src="fotos/c-monstruos.jpg"></div>
+  <p class="s" style="top:808px">Chicos y grandes, todos juntos.</p>
+</section>
+
+<section class="slide">
+  <div class="h">Un reconocimiento<br>para cada niño</div>
+  <div class="pol" style="left:45px;top:240px;width:190px;transform:rotate(-4deg)"><img src="fotos/c-renzo.jpg"></div>
+  <div class="pol" style="left:265px;top:250px;width:190px;transform:rotate(3deg)"><img src="fotos/c-maryanna.jpg"></div>
+  <div class="pol" style="left:485px;top:236px;width:190px;transform:rotate(-2deg)"><img src="fotos/c-dayra.jpg"></div>
+  <div class="pol" style="left:45px;top:560px;width:190px;transform:rotate(3deg)"><img src="fotos/c-alvaro.jpg"></div>
+  <div class="pol" style="left:265px;top:566px;width:190px;transform:rotate(-3deg)"><img src="fotos/c-adrian.jpg"></div>
+  <div class="pol" style="left:485px;top:556px;width:190px;transform:rotate(4deg)"><img src="fotos/c-carlos.jpg"></div>
+</section>
+
+<section class="slide">
+  <div class="h">Con su miss,<br>todo el año juntos</div>
+  <div class="pol" style="left:45px;top:240px;width:190px;transform:rotate(3deg)"><img src="fotos/c-miss-1.jpg"></div>
+  <div class="pol" style="left:265px;top:250px;width:190px;transform:rotate(-3deg)"><img src="fotos/c-miss-2.jpg"></div>
+  <div class="pol" style="left:485px;top:236px;width:190px;transform:rotate(4deg)"><img src="fotos/c-miss-3.jpg"></div>
+  <div class="pol" style="left:45px;top:560px;width:190px;transform:rotate(-4deg)"><img src="fotos/c-miss-4.jpg"></div>
+  <div class="pol" style="left:265px;top:566px;width:190px;transform:rotate(2deg)"><img src="fotos/c-miss-5.jpg"></div>
+  <div class="pol" style="left:485px;top:556px;width:190px;transform:rotate(-3deg)"><img src="fotos/c-miss-6.jpg"></div>
+</section>
+
+<section class="slide">
+  <div class="h">Gracias, familias,<br>por crecer con nosotros</div>
+  <div class="pol" style="left:180px;top:240px;width:360px;transform:rotate(-2deg)"><img src="fotos/c-grupal.jpg"></div>
+  <img class="logo" src="logo-color.png" style="top:780px;width:84px">
+</section>
+
+<script>
+const f = document.getElementById('formas');
+document.querySelectorAll('.slide').forEach(s => s.prepend(f.content.cloneNode(true)));
+</script>
+</body></html>
