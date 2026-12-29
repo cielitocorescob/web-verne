@@ -4,80 +4,94 @@
 *{margin:0;padding:0;box-sizing:border-box}
 body{background:#ddd;font-family:'Poppins',sans-serif}
 .slide{width:720px;height:900px;background:#fffcf8;position:relative;overflow:hidden;margin-bottom:20px}
-.fondo{position:absolute;inset:0}
-.h{position:absolute;left:0;right:0;top:62px;text-align:center;font-family:'Andes Rounded';font-weight:900;color:#c07a5a;font-size:54px;line-height:1.04}
-.s{position:absolute;left:0;right:0;text-align:center;font-size:21px;color:#3f3b38}
-.pol{position:absolute;background:#fffdf9;padding:10px 10px 42px;box-shadow:0 14px 28px rgba(40,28,20,.26),0 2px 6px rgba(40,28,20,.14)}
-.pol img{display:block;width:100%;aspect-ratio:3/4;object-fit:cover}
-.logo{position:absolute;left:50%;transform:translateX(-50%)}
+.foto{position:absolute;left:0;right:0;top:0;background-size:cover;background-repeat:no-repeat}
+.funde{position:absolute;left:0;right:0}
+.iso{position:absolute;right:26px;top:24px;width:30px}
+.txt{position:absolute;left:46px;right:46px}
+.pill{display:inline-block;background:#f5bb4d;color:#3f3b38;font-size:15px;padding:6px 16px;border-radius:20px}
+.h{font-family:'Andes Rounded';font-weight:900;color:#c07a5a;font-size:50px;line-height:1.04;margin-top:14px}
+.h span{color:#3f3b38}
+.c{font-size:18px;color:#3f3b38;line-height:1.45;margin-top:14px}
+.grid{position:absolute;left:24px;right:24px;top:222px;bottom:26px;display:grid;grid-template-columns:repeat(3,1fr);grid-template-rows:repeat(2,1fr);gap:10px}
+.grid div{border-radius:14px;background-size:cover;background-position:center}
 </style></head><body>
 
-<!-- Fondo con formas de marca, se repite en cada lámina -->
-<template id="formas"><svg class="fondo" width="720" height="900" viewBox="0 0 720 900">
-<circle cx="30" cy="40" r="62" fill="#f5bb4d"/><path d="M620 20l90 28-62 70z" fill="#c07a5a" opacity=".9"/>
-<circle cx="40" cy="880" r="58" fill="#538797"/><rect x="590" y="840" width="150" height="50" rx="8" fill="#bfd0b0" transform="rotate(-10 665 865)"/>
-<circle cx="680" cy="210" r="9" fill="#538797"/><circle cx="34" cy="250" r="8" fill="#c07a5a"/></svg></template>
-
 <section class="slide">
-  <div class="h" style="top:70px;font-size:60px">Así cerramos<br>nuestro año</div>
-  <p class="s" style="top:206px">Pequeños pasos, grandes historias</p>
-  <div class="pol" style="left:20px;top:420px;width:190px;transform:rotate(-9deg)"><img src="fotos/c-burbujas.jpg"></div>
-  <div class="pol" style="left:510px;top:430px;width:190px;transform:rotate(8deg)"><img src="fotos/c-paracaidas.jpg"></div>
-  <div class="pol" style="left:190px;top:270px;width:340px;transform:rotate(-2.5deg)"><img src="fotos/c-grupal.jpg"></div>
-  <img class="logo" src="logo-color.png" style="top:798px;width:78px">
+  <div class="foto" style="height:900px;background-image:url(fotos/d-grupal.jpg);background-position:50% 58%"></div>
+  <div class="funde" style="top:430px;height:470px;background:linear-gradient(180deg,rgba(255,252,248,0) 0%,rgba(255,252,248,.92) 48%,#fffcf8 70%)"></div>
+  <img class="iso" src="isotipo.png">
+  <div class="txt" style="top:612px">
+    <span class="pill">Cierre del año 2026</span>
+    <div class="h" style="font-size:60px">Así cerramos<br><span>nuestro año</span></div>
+    <p class="c">Pequeños pasos, grandes historias.</p>
+  </div>
 </section>
 
 <section class="slide">
-  <div class="h">Un año de historias<br>en nuestras paredes</div>
-  <div class="pol" style="left:50px;top:250px;width:330px;transform:rotate(-4deg)"><img src="fotos/c-muestra.jpg"></div>
-  <div class="pol" style="left:370px;top:330px;width:300px;transform:rotate(5deg)"><img src="fotos/c-cuadro.jpg"></div>
-  <p class="s" style="top:800px">Las familias recorrieron lo vivido en el aula.</p>
+  <div class="foto" style="height:640px;background-image:url(fotos/d-cuadro.jpg);background-position:50% 38%"></div>
+  <div class="funde" style="top:440px;height:220px;background:linear-gradient(180deg,rgba(255,252,248,0),#fffcf8 90%)"></div>
+  <img class="iso" src="isotipo.png">
+  <div class="txt" style="top:618px">
+    <span class="pill">La muestra</span>
+    <div class="h">Un año de historias<br><span>en nuestras paredes</span></div>
+    <p class="c">Las familias recorrieron lo vivido en el aula.</p>
+  </div>
 </section>
 
 <section class="slide">
-  <div class="h">Burbujas,<br>risas y juegos</div>
-  <div class="pol" style="left:14px;top:330px;width:260px;transform:rotate(-7deg)"><img src="fotos/c-animadora.jpg"></div>
-  <div class="pol" style="left:446px;top:350px;width:260px;transform:rotate(6deg)"><img src="fotos/c-paracaidas.jpg"></div>
-  <div class="pol" style="left:200px;top:240px;width:320px;transform:rotate(-1.5deg)"><img src="fotos/c-burbujas.jpg"></div>
-  <p class="s" style="top:808px">Una mañana para jugar sin apuro.</p>
+  <div class="foto" style="height:640px;background-image:url(fotos/d-burbujas.jpg);background-position:50% 45%"></div>
+  <div class="funde" style="top:440px;height:220px;background:linear-gradient(180deg,rgba(255,252,248,0),#fffcf8 90%)"></div>
+  <img class="iso" src="isotipo.png">
+  <div class="txt" style="top:618px">
+    <span class="pill">El show</span>
+    <div class="h">Burbujas,<br><span>risas y juegos</span></div>
+    <p class="c">Una mañana para jugar sin apuro.</p>
+  </div>
 </section>
 
 <section class="slide">
-  <div class="h">Jugamos<br>en familia</div>
-  <div class="pol" style="left:14px;top:340px;width:260px;transform:rotate(-6deg)"><img src="fotos/c-gallina.jpg"></div>
-  <div class="pol" style="left:446px;top:350px;width:260px;transform:rotate(7deg)"><img src="fotos/c-panuelos.jpg"></div>
-  <div class="pol" style="left:200px;top:240px;width:320px;transform:rotate(2deg)"><img src="fotos/c-monstruos.jpg"></div>
-  <p class="s" style="top:808px">Chicos y grandes, todos juntos.</p>
+  <div class="foto" style="height:640px;background-image:url(fotos/d-paracaidas.jpg);background-position:50% 55%"></div>
+  <div class="funde" style="top:440px;height:220px;background:linear-gradient(180deg,rgba(255,252,248,0),#fffcf8 90%)"></div>
+  <img class="iso" src="isotipo.png">
+  <div class="txt" style="top:618px">
+    <span class="pill">En familia</span>
+    <div class="h">Jugamos<br><span>todos juntos</span></div>
+    <p class="c">Chicos y grandes, alrededor del mismo paracaídas.</p>
+  </div>
 </section>
 
 <section class="slide">
-  <div class="h">Un reconocimiento<br>para cada niño</div>
-  <div class="pol" style="left:45px;top:240px;width:190px;transform:rotate(-4deg)"><img src="fotos/c-renzo.jpg"></div>
-  <div class="pol" style="left:265px;top:250px;width:190px;transform:rotate(3deg)"><img src="fotos/c-maryanna.jpg"></div>
-  <div class="pol" style="left:485px;top:236px;width:190px;transform:rotate(-2deg)"><img src="fotos/c-dayra.jpg"></div>
-  <div class="pol" style="left:45px;top:560px;width:190px;transform:rotate(3deg)"><img src="fotos/c-alvaro.jpg"></div>
-  <div class="pol" style="left:265px;top:566px;width:190px;transform:rotate(-3deg)"><img src="fotos/c-adrian.jpg"></div>
-  <div class="pol" style="left:485px;top:556px;width:190px;transform:rotate(4deg)"><img src="fotos/c-carlos.jpg"></div>
+  <img class="iso" src="isotipo.png">
+  <div class="txt" style="top:40px">
+    <span class="pill">Reconocimientos</span>
+    <div class="h" style="font-size:44px">Un reconocimiento<br><span>para cada niño</span></div>
+  </div>
+  <div class="grid">
+    <div style="background-image:url(fotos/c-renzo.jpg)"></div><div style="background-image:url(fotos/c-maryanna.jpg)"></div><div style="background-image:url(fotos/c-dayra.jpg)"></div>
+    <div style="background-image:url(fotos/c-alvaro.jpg)"></div><div style="background-image:url(fotos/c-adrian.jpg)"></div><div style="background-image:url(fotos/c-carlos.jpg)"></div>
+  </div>
 </section>
 
 <section class="slide">
-  <div class="h">Con su miss,<br>todo el año juntos</div>
-  <div class="pol" style="left:45px;top:240px;width:190px;transform:rotate(3deg)"><img src="fotos/c-miss-1.jpg"></div>
-  <div class="pol" style="left:265px;top:250px;width:190px;transform:rotate(-3deg)"><img src="fotos/c-miss-2.jpg"></div>
-  <div class="pol" style="left:485px;top:236px;width:190px;transform:rotate(4deg)"><img src="fotos/c-miss-3.jpg"></div>
-  <div class="pol" style="left:45px;top:560px;width:190px;transform:rotate(-4deg)"><img src="fotos/c-miss-4.jpg"></div>
-  <div class="pol" style="left:265px;top:566px;width:190px;transform:rotate(2deg)"><img src="fotos/c-miss-5.jpg"></div>
-  <div class="pol" style="left:485px;top:556px;width:190px;transform:rotate(-3deg)"><img src="fotos/c-miss-6.jpg"></div>
+  <img class="iso" src="isotipo.png">
+  <div class="txt" style="top:40px">
+    <span class="pill">Con su miss</span>
+    <div class="h" style="font-size:44px">Todo el año<br><span>juntos</span></div>
+  </div>
+  <div class="grid">
+    <div style="background-image:url(fotos/c-miss-1.jpg)"></div><div style="background-image:url(fotos/c-miss-2.jpg)"></div><div style="background-image:url(fotos/c-miss-3.jpg)"></div>
+    <div style="background-image:url(fotos/c-miss-4.jpg)"></div><div style="background-image:url(fotos/c-miss-5.jpg)"></div><div style="background-image:url(fotos/c-miss-6.jpg)"></div>
+  </div>
 </section>
 
 <section class="slide">
-  <div class="h">Gracias, familias,<br>por crecer con nosotros</div>
-  <div class="pol" style="left:180px;top:240px;width:360px;transform:rotate(-2deg)"><img src="fotos/c-grupal.jpg"></div>
-  <img class="logo" src="logo-color.png" style="top:780px;width:84px">
+  <div class="foto" style="height:640px;background-image:url(fotos/d-ronda.jpg);background-position:50% 50%"></div>
+  <div class="funde" style="top:440px;height:220px;background:linear-gradient(180deg,rgba(255,252,248,0),#fffcf8 90%)"></div>
+  <div class="txt" style="top:618px">
+    <span class="pill">Gracias</span>
+    <div class="h">Gracias, familias,<br><span>por crecer con nosotros</span></div>
+    <p class="c">Nos vemos pronto.</p>
+  </div>
+  <img src="logo-color.png" style="position:absolute;right:40px;bottom:34px;width:74px">
 </section>
-
-<script>
-const f = document.getElementById('formas');
-document.querySelectorAll('.slide').forEach(s => s.prepend(f.content.cloneNode(true)));
-</script>
 </body></html>
