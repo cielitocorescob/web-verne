@@ -1,0 +1,85 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><style>
+@font-face { font-family:'Andes Rounded'; font-weight:900; src:url(../fonts-marca/AndesRounded-Black.otf) format('opentype'); }
+@font-face { font-family:'Poppins'; font-weight:400; src:url(fonts/Poppins-400.woff2) format('woff2'); }
+@font-face { font-family:'Poppins'; font-weight:500; src:url(fonts/Poppins-500.woff2) format('woff2'); }
+:root{--terra:#c07a5a;--teal:#538797;--crema:#fffcf8;--gris:#3f3b38}
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:#bbb;font-family:'Poppins',sans-serif;color:var(--gris)}
+.p{position:relative;width:1080px;height:1350px;overflow:hidden;background:var(--crema);margin-bottom:24px}
+.v{height:1920px}
+.bg{position:absolute;left:0;right:0;top:0;background-size:cover;background-repeat:no-repeat}
+.fade{position:absolute;left:0;right:0}
+.iso{position:absolute;right:40px;top:36px;width:44px}
+.txt{position:absolute;left:72px;right:72px}
+.k{font-size:25px;color:var(--terra);font-weight:500}
+.h{font-family:'Andes Rounded';font-weight:900;color:var(--terra);font-size:76px;line-height:1.02;margin-top:10px}
+.h span{color:var(--gris)}
+.c{font-size:27px;line-height:1.5;margin-top:16px}
+.obs{position:absolute;left:0;right:0;bottom:0;height:210px;background:var(--crema);display:flex;align-items:center;padding:0 76px;font-size:31px;line-height:1.45}
+.cover-t{position:absolute;left:70px;right:70px;text-align:center;font-family:'Andes Rounded';font-weight:900;color:#fff;font-size:80px;line-height:1.04;text-shadow:0 3px 24px rgba(0,0,0,.35),0 1px 4px rgba(0,0,0,.25)}
+.bn{position:absolute;left:0;right:0;height:675px;background-size:cover}
+.bn::after{content:'';position:absolute;left:0;right:0;bottom:0;height:260px;background:linear-gradient(180deg,rgba(0,0,0,0),rgba(0,0,0,.5))}
+.bn p{position:absolute;z-index:1;left:0;right:0;bottom:56px;text-align:center;color:#fff;font-size:44px;font-weight:400;text-shadow:0 2px 18px rgba(0,0,0,.45)}
+</style></head><body>
+
+<!-- 1 Talleres en versión tranquila -->
+<section class="p" id="talleres-tranquilo">
+  <div class="bg" style="height:1000px;background-image:url(fotos/arte-hojas.jpg);background-position:50% 40%"></div>
+  <div class="fade" style="top:760px;height:260px;background:linear-gradient(180deg,rgba(255,252,248,0),#fffcf8 92%)"></div>
+  <img class="iso" src="isotipo.png">
+  <div class="txt" style="top:1000px">
+    <div class="h" style="font-size:72px">Talleres <span>de verano</span></div>
+    <p class="c">Del 4 al 29 de enero. Lunes, miércoles y viernes, por las mañanas.</p>
+  </div>
+</section>
+
+<!-- 2 y 3 Fotos documentales -->
+<section class="p" id="foto-luz"><div class="bg" style="height:1350px;background-image:url(fotos/luz.jpg);background-position:50% 45%"></div></section>
+<section class="p" id="foto-cuidado"><div class="bg" style="height:1350px;background-image:url(fotos/cuidado.jpg);background-position:50% 55%"></div></section>
+
+<!-- 4 Portada del reel de matrículas -->
+<section class="p v" id="portada-matriculas">
+  <div class="bg" style="height:1920px;background-image:url(../reel-matriculas/fotos/aula-sol.jpg);background-position:72% 50%"></div>
+  <div class="fade" style="top:1100px;height:820px;background:linear-gradient(180deg,rgba(30,20,14,0),rgba(30,20,14,.38))"></div>
+  <div class="cover-t" style="top:1360px">Ven a conocer<br>nuestras aulas</div>
+</section>
+
+<!-- 5 Frase en blanco y negro -->
+<section class="p" id="frase-bn">
+  <div class="bn" style="top:0;background-image:url(fotos/bn-mirada.jpg);background-position:50% 42%"><p>Primero, mirar.</p></div>
+  <div class="bn" style="top:675px;background-image:url(fotos/bn-sonrisa.jpg);background-position:50% 55%"><p>Después, meter las manos.</p></div>
+</section>
+
+<!-- 6 a 11 Carrusel de documentación pedagógica -->
+<section class="p" id="tierra-1">
+  <div class="bg" style="height:1010px;background-image:url(fotos/barro-dos.jpg);background-position:50% 45%"></div>
+  <div class="fade" style="top:780px;height:250px;background:linear-gradient(180deg,rgba(255,252,248,0),#fffcf8 92%)"></div>
+  <img class="iso" src="isotipo.png">
+  <div class="txt" style="top:1010px">
+    <p class="k">Documentación pedagógica</p>
+    <div class="h" style="font-size:70px">Manos <span>en la tierra</span></div>
+    <p class="c">Lo que pasó cuando juntamos tierra, agua y hojas.</p>
+  </div>
+</section>
+<section class="p" id="tierra-2"><div class="bg" style="height:1140px;background-image:url(fotos/frasco.jpg);background-position:50% 45%"></div><div class="obs">Primero observan. Tocan con cuidado, huelen y comparan.</div></section>
+<section class="p" id="tierra-3"><div class="bg" style="height:1140px;background-image:url(fotos/vierte.jpg);background-position:50% 50%"></div><div class="obs">Luego llega el agua. ¿Qué pasa si la tierra se moja?</div></section>
+<section class="p" id="tierra-4"><div class="bg" style="height:1140px;background-image:url(fotos/tierra.jpg);background-position:50% 40%"></div><div class="obs">Prueban, mezclan y vuelven a probar. Cada intento es una pregunta.</div></section>
+<section class="p" id="tierra-5"><div class="bg" style="height:1140px;background-image:url(fotos/grupo.jpg);background-position:50% 50%"></div><div class="obs">Al lado de otros, también aprenden mirando lo que hacen sus compañeros.</div></section>
+<section class="p" id="tierra-6">
+  <div class="txt" style="top:500px;text-align:center">
+    <div class="h" style="font-size:58px;line-height:1.15">Cuando un niño mezcla<br>tierra y agua, <span>está<br>construyendo sus propias<br>teorías sobre el mundo.</span></div>
+  </div>
+  <img src="logo-color.png" style="position:absolute;left:50%;transform:translateX(-50%);bottom:110px;width:110px">
+</section>
+
+<!-- 12 y 13 Fotos documentales -->
+<section class="p" id="foto-arandanos"><div class="bg" style="height:1350px;background-image:url(fotos/arandanos.jpg);background-position:50% 40%"></div></section>
+<section class="p" id="foto-nombre"><div class="bg" style="height:1350px;background-image:url(fotos/nombre.jpg);background-position:55% 45%"></div></section>
+
+<!-- 14 Nueva portada del reel del cierre -->
+<section class="p v" id="portada-cierre">
+  <div class="bg" style="height:1920px;background-image:url(../reel-clausura/fotos/d-grupal.jpg);background-position:50% 50%"></div>
+  <div class="fade" style="top:1100px;height:820px;background:linear-gradient(180deg,rgba(30,20,14,0),rgba(30,20,14,.38))"></div>
+  <div class="cover-t" style="top:1360px">Así cerramos<br>nuestro año</div>
+</section>
+</body></html>
